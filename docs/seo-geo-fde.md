@@ -51,7 +51,7 @@ References: [Dinesh Solanki — SEO/AEO/GEO for engineer portfolios](https://din
 
 ## Checklist for Miguel (outside this PR)
 
-- [x] LinkedIn public URL confirmed: `https://www.linkedin.com/in/miguel-giraldo-duque/` (old `miguel-giraldo-duke-5a680b299` was 404). Wired into hero + `sameAs`.
+- [x] LinkedIn public URL confirmed: `https://www.linkedin.com/in/miguel-giraldo-duque-fde/` (previous vanity `miguel-giraldo-duque` updated). Wired into hero + `sameAs`.
 - [ ] Rewrite LinkedIn headline + About with the same role keywords (FDE / Applied AI / Full-stack AI + Next.js/TypeScript + Buenos Aires / remote).
 - [ ] Set Open to Work for recruiters; Featured → portfolio + best case (UDA narrative / Qnow Space).
 - [ ] Declare English level on site + LinkedIn (TODO in FAQ until then).

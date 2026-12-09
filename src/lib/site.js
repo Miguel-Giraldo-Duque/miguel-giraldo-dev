@@ -2,7 +2,7 @@
  * Single source of truth for SEO / GEO / schema identity.
  * Keep values aligned with visible copy in dictionaries and Presentation.
  *
- * LinkedIn confirmed by Miguel: https://www.linkedin.com/in/miguel-giraldo-duque/
+ * LinkedIn confirmed by Miguel: https://www.linkedin.com/in/miguel-giraldo-duque-fde/
  * TODO(Miguel): add YouTube (or other) sameAs when a public channel exists.
  * TODO(Miguel): confirm English level for meta/FAQ (not stated on the site yet).
  * TODO(Miguel): reconfirm “+4 / +2 years” claims when they change.
@@ -26,7 +26,7 @@ export const PERSON = {
 };
 
 export const SAME_AS = [
-  "https://www.linkedin.com/in/miguel-giraldo-duque/",
+  "https://www.linkedin.com/in/miguel-giraldo-duque-fde/",
   "https://github.com/Miguel-Giraldo-Duque",
 ];
 
